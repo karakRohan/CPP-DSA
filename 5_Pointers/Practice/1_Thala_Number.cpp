@@ -32,6 +32,7 @@ bool isThalaNumber(int n) {
     return false;
 }
 
+
 int main() {
     int n;
     cout << "Enter a number: ";
