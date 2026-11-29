@@ -62,6 +62,5 @@ int main() {
     change(s);
     cout << s.name << endl;
 
-    return 0;
-    
+    return 0;  
 }
