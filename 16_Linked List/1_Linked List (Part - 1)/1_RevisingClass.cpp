@@ -63,4 +63,5 @@ int main() {
     cout << s.name << endl;
 
     return 0;
+    
 }
