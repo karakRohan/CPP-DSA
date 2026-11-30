@@ -29,7 +29,6 @@ void displayRev(Node* tail){ // 0(1) Space
     cout<<endl;
 }
 
-
 void displayRec(Node* head){ // 0(n) Space
     if(head==NULL) return;
     cout<<head->val<<" ";
