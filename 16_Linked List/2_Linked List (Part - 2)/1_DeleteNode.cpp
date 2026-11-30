@@ -22,7 +22,6 @@ void display(Node *head)
     cout << endl;
 }
 
-
 Node *deletenode(Node *head, int targetVal)
 {
     if (head->val == targetVal)
